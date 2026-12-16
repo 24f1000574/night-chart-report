@@ -1,2 +1,8 @@
-# night-chart-report
-Daily revenue chart extraction report
+# Night Chart Revenue Report
+
+This repository contains the extracted daily revenue report for assignment `a0b7b19c91c3918fa38af189`.
+
+## Files
+
+- `report.json` — Extracted assignment ID and whole-dollar integer revenue values mapped by date code (`D01`–`D12`).
+- `extract.txt` — Reproducible extraction instructions and script.

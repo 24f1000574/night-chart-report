@@ -1,0 +1,37 @@
+Reproducible Extraction Instructions
+====================================
+
+1. Open the interactive Daily Revenue chart page in a browser during the active window.
+2. Record the Assignment ID displayed on the chart header (`a0b7b19c91c3918fa38af189`).
+3. For each date code (`D01` through `D12`) on the chart:
+   - Hover over or click the data point on the interactive chart to display the exact tooltip/readout, or inspect the rendered SVG/canvas/state data in DevTools.
+   - Record the exact whole-dollar integer revenue value.
+4. Construct `report.json` with keys `assignment` (string) and `values` (object mapping each date code `D01`..`D12` to its integer revenue):
+
+```python
+import json
+
+report = {
+    "assignment": "a0b7b19c91c3918fa38af189",
+    "values": {
+        "D01": 37996,
+        "D02": 26854,
+        "D03": 43493,
+        "D04": 99945,
+        "D05": 31355,
+        "D06": 12471,
+        "D07": 83711,
+        "D08": 71940,
+        "D09": 42011,
+        "D10": 83789,
+        "D11": 25020,
+        "D12": 97074,
+    },
+}
+
+with open("report.json", "w", encoding="utf-8") as f:
+    json.dump(report, f, indent=2)
+    f.write("\n")
+```
+
+5. Commit `report.json`, `README.md`, and `extract.txt` together in the same commit on a public GitHub repository, ensuring no sign-in links, tokens, or email addresses are included.
