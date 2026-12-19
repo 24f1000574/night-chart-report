@@ -2,28 +2,28 @@ Reproducible Extraction Instructions
 ====================================
 
 1. Open the interactive Daily Revenue chart page in a browser during the active window.
-2. Record the Assignment ID displayed on the chart header (`a2c95856746cc460e2a9ff18`).
-3. Use the Week selector dropdown (`Week 1` for `D01`–`D06`, `Week 2` for `D07`–`D12`) and click each date button (`D01` through `D12`) to display and read the exact whole-dollar integer revenue value.
+2. Record the Assignment ID displayed on the chart header (`272baa531f02d0c598f87d28`).
+3. Use the Date range (zoom) selector (`D01–D04`, `D05–D08`, `D09–D12`) and click each date button (`D01` through `D12`) to display and read the exact whole-dollar integer revenue value.
 4. Construct `report.json` with keys `assignment` (string) and `values` (object mapping each date code `D01`..`D12` to its integer revenue):
 
 ```python
 import json
 
 report = {
-    "assignment": "a2c95856746cc460e2a9ff18",
+    "assignment": "272baa531f02d0c598f87d28",
     "values": {
-        "D01": 18804,
-        "D02": 40111,
-        "D03": 25956,
-        "D04": 68138,
-        "D05": 68129,
-        "D06": 61726,
-        "D07": 84266,
-        "D08": 20292,
-        "D09": 22178,
-        "D10": 94832,
-        "D11": 29554,
-        "D12": 60032,
+        "D01": 5280,
+        "D02": 5595,
+        "D03": 3619,
+        "D04": 2742,
+        "D05": 4719,
+        "D06": 3187,
+        "D07": 7578,
+        "D08": 5519,
+        "D09": 4741,
+        "D10": 3328,
+        "D11": 7976,
+        "D12": 2756,
     },
 }
 
